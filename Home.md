@@ -40,3 +40,4 @@
 
 * 数组 ` var list = [String]() 或 Array<String>()`
 * 字典 `var dic = Dictionary<String,Int>()`
+* struct,enum
