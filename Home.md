@@ -9,3 +9,4 @@ Welcome to the Swift wiki!
 > var str:String = "Hello, World" // 显示类型与赋值本身类型要一致
 > 2.8 为类型值（即字面量）
 
+
