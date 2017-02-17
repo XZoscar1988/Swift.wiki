@@ -4,4 +4,5 @@ Welcome to the Swift wiki!
 * Swift是一门强类型语言
 * 变量与常量var&let
 * 初始值 或 类型
+
     var str = "Hello, World" // 类型推断
