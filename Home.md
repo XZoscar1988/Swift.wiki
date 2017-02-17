@@ -23,5 +23,6 @@
 * ??操作符 等同于?:构成的表达式
 
 * 元组 
+
 ` let (appType,appName) = ("game","2048") `
 ` let myProject = (one:"game",two:2048); myProject.one 或myProject.0`
