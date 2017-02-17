@@ -11,3 +11,5 @@
 
   `2.8 为类型值（即字面量）`
 
+* Foundation基础类型：String&&Character,Int,Double&&Float,Bool,
+* 值类型和引用类型
