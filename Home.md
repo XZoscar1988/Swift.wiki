@@ -15,8 +15,8 @@
 * 值类型和引用类型 `在Swift中大多数是值类型 !?`
 * 可选optional 即泛型<T> , nil为Swift中的关键字
 
-`var val:Int? 或 var val:Optional<Int> // 可选变量不会返回任何东西！`
-`var val:Int? = nil // 可选变量或常量默认会初始化为nil`
+  `var val:Int? 或 var val:Optional<Int> // 可选变量不会返回任何东西！`
+  `var val:Int? = nil // 可选变量或常量默认会初始化为nil`
 
 * 字符串插值 `var val:Int?; println("value is \(val)")`
 * 隐式解析! `var str:String! = "Hello, World"`
@@ -24,5 +24,19 @@
 
 * 元组 
 
-` let (appType,appName) = ("game","2048") `
-` let myProject = (one:"game",two:2048); myProject.one 或myProject.0`
+  ` let (appType,appName) = ("game","2048") `
+  ` let myProject = (one:"game",two:2048); myProject.one 或myProject.0`
+
+* typealias关键字 `如 typealias A = B`
+
+* 强制类型转换 ` 如 Int(12.4) `
+
+* 断言assert()函数 ` assert(a < 0, "出错了...") `
+
+* 运算符
+  
+   ` a !==  b // a和b 是否引用同一个对象 `
+   ` 区间运算符 ...  如 for idx in 0...5 {}`
+
+* 数组 ` var list = [String]() 或 Array<String>()`
+* 字典 `var dic = Dictionary<String,Int>()`
