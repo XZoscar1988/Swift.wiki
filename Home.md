@@ -13,3 +13,5 @@
 
 * Foundation基础类型：String&&Character,Int,Double&&Float,Bool,
 * 值类型和引用类型
+
+  `在Swift大多数是值类型 !?`
