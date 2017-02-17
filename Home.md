@@ -1,4 +1,4 @@
-**# Welcome to the Swift wiki!**
+**Welcome to the Swift wiki!** 没有不好的程序，只有不合适的应用场景
 
 * Swift语言于2014/06于WWDC大会上公开
 * Swift是一门强类型语言
@@ -21,3 +21,7 @@
 * 字符串插值 `var val:Int?; println("value is \(val)")`
 * 隐式解析! `var str:String! = "Hello, World"`
 * ??操作符 等同于?:构成的表达式
+
+* 元组 
+` let (appType,appName) = ("game","2048") `
+` let myProject = (one:"game",two:2048); myProject.one 或myProject.0`
