@@ -14,4 +14,6 @@
 * Foundation基础类型：String&&Character,Int,Double&&Float,Bool,
 * 值类型和引用类型
 
-  `在Swift大多数是值类型 !?`
+  `在Swift中大多数是值类型 !?`
+* 可选optional 即泛型<T>
+`var val:Int? 或 var val:Optional<Int>`
