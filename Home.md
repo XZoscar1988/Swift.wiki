@@ -12,6 +12,10 @@
         2.8 为类型值（即字面量）
 
 * Foundation基础类型：String&&Character,Int,Double&&Float,Bool,
+
+        String //
+        ==, += 
+
 * 值类型和引用类型 `在Swift中大多数是值类型 !?`
 * 可选optional 即泛型<T> , nil为Swift中的关键字
 
