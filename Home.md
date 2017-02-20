@@ -7,21 +7,24 @@
 * 变量与常量var&let
 * 初始值 或 类型
 
-    var str = "Hello, World" // 类型推断
-    var str:String = "Hello, World" // 显示类型与赋值本身类型要一致
-    2.8 为类型值（即字面量）
+        var str = "Hello, World" // 类型推断
+        var str:String = "Hello, World" // 显示类型与赋值本身类型要一致
+        2.8 为类型值（即字面量）
 
 * Foundation基础类型：String&&Character,Int,Double&&Float,Bool,
 * 值类型和引用类型 `在Swift中大多数是值类型 !?`
 * 可选optional 即泛型<T> , nil为Swift中的关键字
 
-      var val:Int? 或 var val:Optional<Int> // 可选变量不会返回任何东西！
-      var val:Int? = nil // 可选变量或常量默认会初始化为nil
 
-      var tableView:UITableView? // 声明一个可选变量 默认为nil
-      self.tableView = UITableView(UITableViewCell.self,forCellReuseIdentify:"cell")
-      self.tableView?.delegate = self // ?修饰表明tableView可能为空
-      self.tableView!.dataSource = self // !修饰表明此时确定tableView已定存在
+        var val:Int? 或 var val:Optional<Int> // 可选变量不会返回任何东西！
+        var val:Int? = nil // 可选变量或常量默认会初始化为nil
+
+        var tableView:UITableView? // 声明一个可选变量 默认为nil
+        self.tableView = UITableView(UITableViewCell.self,forCellReuseIdentify:"cell")
+        self.tableView?.delegate = self // ?修饰表明tableView可能为空
+        self.tableView!.dataSource = self // !修饰表明此时确定tableView已定存在
+
+        ?和! 主要给编译器使用
 
 * 字符串插值 `var val:Int?; println("value is \(val)")`
 * 隐式解析! `var str:String! = "Hello, World"`
