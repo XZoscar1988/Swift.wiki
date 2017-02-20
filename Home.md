@@ -7,18 +7,16 @@
 * 变量与常量var&let
 * 初始值 或 类型
 
-  ` var str = "Hello, World" // 类型推断`
-
-  `var str:String = "Hello, World" // 显示类型与赋值本身类型要一致`
-
-  `2.8 为类型值（即字面量）`
+    var str = "Hello, World" // 类型推断
+    var str:String = "Hello, World" // 显示类型与赋值本身类型要一致
+    2.8 为类型值（即字面量）
 
 * Foundation基础类型：String&&Character,Int,Double&&Float,Bool,
 * 值类型和引用类型 `在Swift中大多数是值类型 !?`
 * 可选optional 即泛型<T> , nil为Swift中的关键字
 
-  `var val:Int? 或 var val:Optional<Int> // 可选变量不会返回任何东西！`
-  `var val:Int? = nil // 可选变量或常量默认会初始化为nil`
+      var val:Int? 或 var val:Optional<Int> // 可选变量不会返回任何东西！`
+      var val:Int? = nil // 可选变量或常量默认会初始化为nil`
 
       var tableView:UITableView? // 声明一个可选变量 默认为nil
       self.tableView = UITableView(UITableViewCell.self,forCellReuseIdentify:"cell")
@@ -31,8 +29,8 @@
 
 * 元组 
 
-  ` let (appType,appName) = ("game","2048") `
-  ` let myProject = (one:"game",two:2048); myProject.one 或myProject.0`
+      let (appType,appName) = ("game","2048") 
+      let myProject = (one:"game",two:2048); myProject.one 或myProject.0
 
 * typealias关键字 `如 typealias A = B`
 
