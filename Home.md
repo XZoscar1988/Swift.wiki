@@ -1,5 +1,7 @@
 **Welcome to the Swift wiki!** 没有不好的程序，只有不合适的应用场景
 
+[https://swift.org](https://swift.org)
+
 * Swift语言于2014/06于WWDC大会上公开
 * Swift是一门强类型语言
 * 变量与常量var&let
@@ -17,6 +19,11 @@
 
   `var val:Int? 或 var val:Optional<Int> // 可选变量不会返回任何东西！`
   `var val:Int? = nil // 可选变量或常量默认会初始化为nil`
+
+  var tableView:UITableView? // 声明一个可选变量 默认为nil
+  self.tableView = UITableView(UITableViewCell.self,forCellReuseIdentify:"cell")
+  self.tableView?.delegate = self // ?修饰表明tableView可能为空
+  self.tableView!.dataSource = self // !修饰表明此时确定tableView已定存在
 
 * 字符串插值 `var val:Int?; println("value is \(val)")`
 * 隐式解析! `var str:String! = "Hello, World"`
