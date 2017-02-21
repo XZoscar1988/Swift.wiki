@@ -1,6 +1,7 @@
 **Welcome to the Swift wiki!** 没有不好的程序，只有不合适的应用场景
 
 [https://swift.org](https://swift.org)
+[http://wiki.jikexueyuan.com/project/swift](http://wiki.jikexueyuan.com/project/swift)
 
 * Swift语言于2014/06于WWDC大会上公开
 * Swift是一门强类型语言
@@ -52,4 +53,18 @@
 
 * 数组 ` var list = [String]() 或 Array<String>()`
 * 字典 `var dic = Dictionary<String,Int>()`
-* struct,enum
+* struct,enum,class
+* 函数参数，返回值
+        func someFunction(argumentLabel parameterName: Int) -> String {
+           // 在函数体内，parameterName 代表参数值
+        }
+        
+        // 省略外部参数（参数标签）
+        func someFunction(_ parameterName: Int) -> String {
+           // 在函数体内，parameterName 代表参数值
+        }
+
+        // 返回值可选
+         func someFunction(_ parameterName: Int) -> String？ {
+           // 在函数体内，parameterName 代表参数值
+        }
