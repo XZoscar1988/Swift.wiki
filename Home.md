@@ -98,7 +98,7 @@
         func chooseStepFunction(backward: Bool) -> (Int) -> Int {
              return backward ? stepBackward : stepForward
         }
-* 闭包 [http://wiki.jikexueyuan.com/project/swift/chapter2/07_Closures.html](http://wiki.jikexueyuan.com/project/swift/chapter2/07_Closures.html)
+* 闭包 及 内联闭包 [http://wiki.jikexueyuan.com/project/swift/chapter2/07_Closures.html](http://wiki.jikexueyuan.com/project/swift/chapter2/07_Closures.html)
 
         // 闭包表达式语法有如下的一般形式
         { (parameters) -> returnType in
