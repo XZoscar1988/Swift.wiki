@@ -55,6 +55,7 @@
 * 字典 `var dic = Dictionary<String,Int>()`
 * struct,enum,class
 * 函数参数，返回值
+
         func someFunction(argumentLabel parameterName: Int) -> String {
            // 在函数体内，parameterName 代表参数值
         }
@@ -63,8 +64,24 @@
         func someFunction(_ parameterName: Int) -> String {
            // 在函数体内，parameterName 代表参数值
         }
-
+       
+        // inout关键字 即’参数引用‘？
+        func someFunction(argumentLabel parameterName: inout Int) -> String {
+           // 在函数体内，parameterName 代表参数值
+        }
+        var value = 3
+        someFunction(argumentLabel &value)
+       
         // 返回值可选
          func someFunction(_ parameterName: Int) -> String？ {
            // 在函数体内，parameterName 代表参数值
+        }
+
+* 函数类型
+
+        // 函数类型 作为变量类型
+        var mathFunction: (Int, Int) -> Int
+        // 函数类型 作为形参
+        func printMathResult(_ mathFunction: (Int, Int) -> Int, _ a: Int, _ b: Int) {
+            print("Result: \(mathFunction(a, b))")
         }
