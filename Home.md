@@ -109,3 +109,5 @@
 
         // 懒加载
         lazy var importer = DataImporter()
+
+* 类继承 [http://wiki.jikexueyuan.com/project/swift/chapter2/13_Inheritance.html](http://wiki.jikexueyuan.com/project/swift/chapter2/13_Inheritance.html)
