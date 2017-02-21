@@ -54,7 +54,7 @@
 * 数组 ` var list = [String]() 或 Array<String>()`
 * 字典 `var dic = Dictionary<String,Int>()`
 * struct,enum,class
-* 函数参数，返回值
+* 函数参数，返回值 [http://wiki.jikexueyuan.com/project/swift/chapter2/06_Functions.html](http://wiki.jikexueyuan.com/project/swift/chapter2/06_Functions.html)
 
         func someFunction(argumentLabel parameterName: Int) -> String {
            // 在函数体内，parameterName 代表参数值
@@ -64,6 +64,11 @@
         func someFunction(_ parameterName: Int) -> String {
            // 在函数体内，parameterName 代表参数值
         }
+
+        // 默认参数值
+        func someFunction(parameterWithoutDefault: Int, parameterWithDefault: Int = 12) {
+             // 如果你在调用时候不传第二个参数，parameterWithDefault 会值为 12 传入到函数体中。
+         }
        
         // inout关键字 即’参数引用‘？
         func someFunction(argumentLabel parameterName: inout Int) -> String {
@@ -71,7 +76,9 @@
         }
         var value = 3
         someFunction(argumentLabel &value)
-       
+
+          
+
         // 返回值可选
          func someFunction(_ parameterName: Int) -> String？ {
            // 在函数体内，parameterName 代表参数值
