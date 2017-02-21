@@ -85,3 +85,7 @@
         func printMathResult(_ mathFunction: (Int, Int) -> Int, _ a: Int, _ b: Int) {
             print("Result: \(mathFunction(a, b))")
         }
+        // 函数类型 作为返回值
+        func chooseStepFunction(backward: Bool) -> (Int) -> Int {
+             return backward ? stepBackward : stepForward
+        }
