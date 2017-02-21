@@ -104,3 +104,8 @@
         { (parameters) -> returnType in
           statements
         }
+
+* lazy关键字
+
+        // 懒加载
+        lazy var importer = DataImporter()
