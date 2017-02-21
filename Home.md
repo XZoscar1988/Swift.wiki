@@ -54,7 +54,9 @@
 * 数组 ` var list = [String]() 或 Array<String>()`
 * 字典 `var dic = Dictionary<String,Int>()`
 * struct,enum,class
-* 函数参数，返回值 [http://wiki.jikexueyuan.com/project/swift/chapter2/06_Functions.html](http://wiki.jikexueyuan.com/project/swift/chapter2/06_Functions.html)
+* 函数参数，返回值
+[http://wiki.jikexueyuan.com/project/swift/chapter2/06_Functions.html](http://wiki.jikexueyuan.com/project/swift/chapter2/06_Functions.html)
+[https://developer.apple.com/library/content/documentation/Swift/Conceptual/Swift_Programming_Language/Declarations.html#//apple_ref/doc/uid/TP40014097-CH34-ID545](https://developer.apple.com/library/content/documentation/Swift/Conceptual/Swift_Programming_Language/Declarations.html#//apple_ref/doc/uid/TP40014097-CH34-ID545)
 
         func someFunction(argumentLabel parameterName: Int) -> String {
            // 在函数体内，parameterName 代表参数值
@@ -71,7 +73,6 @@
          }
        
         // inout关键字 即’参数引用‘？ 
-             [https://developer.apple.com/library/content/documentation/Swift/Conceptual/Swift_Programming_Language/Declarations.html#//apple_ref/doc/uid/TP40014097-CH34-ID545](https://developer.apple.com/library/content/documentation/Swift/Conceptual/Swift_Programming_Language/Declarations.html#//apple_ref/doc/uid/TP40014097-CH34-ID545)
         func someFunction(argumentLabel parameterName: inout Int) -> String {
            // 在函数体内，parameterName 代表参数值
         }
